@@ -1,0 +1,1 @@
+© [Megadragon](https://github.com/Megadragon), [2015](http://en.wikipedia.org/wiki/2015)
